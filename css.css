@@ -1,0 +1,421 @@
+
+* {
+    box-sizing: border-box;
+}
+/*هيكل الموقع*/
+body {
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(to bottom right, #030014, #4B0082, #4361EE);
+    color: white;
+    font-family: "Cairo", sans-serif;
+    margin: 0px;
+    padding: 15px;
+}
+html, body {
+    overflow-x: hidden;
+}
+/*لينكات صفحه المنتجات*/
+.z {
+    background-color: #030014;
+    border-radius: 20px;
+    padding: 3px;
+    width: 100%;
+    overflow: hidden;
+    box-shadow: 0px 0px 15px rgb(67, 17, 147);
+}
+ul{
+    list-style: none;
+    padding: 6px;
+}
+.a {
+    padding: 10px;
+    margin: 2px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    animation-name: x;
+    animation-duration: 2s;
+    display: inline-block;
+    animation-delay: 1s;
+    animation-fill-mode: forwards;
+    position: relative;
+    top: 5px;
+    right: 0px;
+    transition: all 0.5s ease-in;
+}
+.a:hover {
+    color: #4361EE;
+    transform: translateY(-5px);
+}
+section .a:hover{
+    box-shadow: 0px 0px 10px #4361EE;
+}
+@keyframes x {
+    0% {
+        right: 10px;
+    }
+    100% {
+        top: -2px;
+        right: 40%;
+    }
+}
+/*لينكات الصفحه الرئيسيه*/
+#s {
+    background-color: #030014;
+    border-radius: 20px;
+    padding: 5px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    box-shadow: 0px 0px 15px rgb(67, 17, 147);
+    height: 20%;
+}
+.q {
+    padding: 10px;
+    margin: 0px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    font-size: 20px;
+}
+.q:hover {
+    color: #4361EE;
+    transform: translateY(-5px);
+}
+section .q{
+    background-color: #17132F80
+}
+section .a{
+    background-color: #17132F80;
+    animation-name:w;
+}
+/*الكروت*/
+/*الكرت الاول مع الكرت التاني*/
+.card1 {
+    background-color: #17132F;
+    border-radius: 7px;
+    max-width: 366px;
+    width: 100%;
+    min-height: 410px;
+    margin: 10px;
+    border: 1px solid #4361EE;
+    box-shadow: 0px 0px 15px #4361ee59;
+    transition: 0.5s ease;
+    display: flex;
+    flex-wrap: wrap;
+}
+.card2 {
+    background-color: #17132F;
+    border-radius: 7px;
+    max-width: 366px;
+    width: 100%;
+    margin: 10px;
+    border: 1px solid #4361EE;
+    transition: 0.5s ease;
+    min-height: 500px;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    transition: 0.5s ease;
+    direction: ltr;
+}
+.card2:hover, .card1:hover {
+    transform: perspective(1000px) translateY(-5px) rotateY(10deg) rotateX(5deg);
+    box-shadow: 0px 0px 15px #4361ee59;
+}
+.card2:hover .leno img {
+    transform: translateZ(40px) scale(1.05);
+}
+.card1:hover .leno img{
+    transform: translateZ(10px) scale(1.03);
+}
+.pro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 20px;
+}
+.pro section {
+    display: contents;
+}
+.leno {
+    max-width: 600px;
+    width: 100%;
+}
+.leno img {
+    max-width: 400px;
+    object-fit: cover;
+    border-radius: 7px;
+    border: 1px solid #4361EE;
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    transition: 0.5s ease;
+    transform: translateZ(0);
+}
+.card5{
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+/*الكرت الاول الي في تفاصيل المنتج*/
+.aa {
+    width: 100%;
+    max-width: 900px;
+    min-height: 450px;
+    background-color: #17132F;
+    border: 2px solid #4361EE;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    text-align: center;
+}
+section .aa{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.info ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+.info li{
+    background-color: #221c47;
+    border-radius: 5px;
+    padding: 10px;
+    transition:all 0.6s ease-in;
+}
+.info li:hover{
+    transform: translateY(-3px);
+    box-shadow:0px 0px 10px #4361EE;
+}
+article .p{
+    color: white;
+    transition: all 0.3s ease-in;
+}
+article .p:hover{
+    color: #400c63;
+    transform: scale(1.02);
+}
+.aa .laptop{
+    max-width: 350px;
+    width: 100%;
+}
+.info {
+    flex: 1 1 250px;
+}
+.laptop {
+    display: block;
+    width: 90%;
+    max-width: 550px;
+    height: auto;
+    margin: 10px auto 20px;
+    border-radius: 5px;
+    border: 1px solid #4361EE;
+}
+/*النصوص*/
+h3 {
+    margin: auto 15px;
+    font-size: 20px;
+}
+h3:hover {
+    color: #BCA7FF;
+}
+p {
+    font-size: 17px;
+    margin: auto 15px;
+}
+p:hover {
+    color: #BCA7FF;
+}
+.gg {
+    font-size: 12px;
+    position: absolute;
+    top: 3px;
+    right: 0px;
+}
+.price {
+    font-size: 20px;
+    margin: 0px 10px;
+    line-height: 2;
+}
+.p {
+    font-size: 25px;
+    color: white;
+    margin: 15px 0;
+}
+.p:hover {
+    color: #BCA7FF;
+}
+.wel {
+    text-align: center;
+    font-size: 35px;
+    margin-top: 0px;
+    margin-bottom: 7px;
+}
+.dis {
+    text-align: center;
+    font-size: 30px;
+    margin: 0px;
+}
+/*ازرار الموقع*/
+.click {
+    position: sticky;
+    margin: auto 15px;
+    background-color: #292052;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.4s ease-out;
+}
+.click:hover {
+    color: #BCA7FF;
+    transform: scale(1.02);
+    transform: translateY(-3px) scale(1.04);
+}
+.c {
+    display: inline-block;
+    background-color: #292052;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    padding: 8px 20px;
+    margin: 10px;
+    transition: all 0.4s ease-out;
+}
+.c:hover {
+    box-shadow: 0 0 15px #4361ee99;
+    color: #BCA7FF;
+    transform: scale(1.03);
+}
+button{
+    background-color: #300875;
+    border-radius: 5px;
+    border: 1px solid #2d0a7d;
+    margin: 10px;
+    transition: all 0.5s ease-in-out ;
+    color: white;
+    position: absolute;
+    left: 10px ;
+    top: 10px;
+    font-size: 15px;
+}
+button:hover{
+    box-shadow:0px 0px 10px #BCA7FF;
+    transform: translateY(-2px);
+    color: #4361EE;
+    cursor: pointer;
+}
+body.light-mode{
+    background-image: linear-gradient(to bottom right, #100a31, #6e06b9, #5574ff);
+}
+button:active{
+    transform: scale(1.02);
+}
+/*صوره الصفحه الرئيسيه*/
+.m {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid #4361EE;
+    position: relative;
+    top: 14px;
+}
+/*تجاوب الموقع*/
+@media (max-width: 465px) {
+    @keyframes x {
+        0% {
+            right: 0px;
+            top: -2px;
+        }
+        100% {
+            right: 95px;
+            top: -2px;
+        }
+    }
+}
+@media (max-width: 426px) {
+    @keyframes x {
+        0% {
+            right: 0px;
+            top: -2px;
+        }
+        100% {
+            top: -2px;
+            right: 80px;
+        }
+    }
+    .wel {
+        text-align: center;
+        font-size: 15px;
+        margin-top: 0px;
+        margin-bottom: 7px;
+    }
+    .dis {
+        text-align: center;
+        font-size: 20px;
+        margin: 0px;
+    }
+}
+@media (max-width: 376px) {
+    @keyframes x {
+        0% {
+            right: 0px;
+            top: -2px;
+        }
+        100% {
+            top: -2px;
+            right: 55px;
+        }
+    }
+    .wel {
+        text-align: center;
+        font-size: 15px;
+        margin-top: 0px;
+        margin-bottom: 7px;
+    }
+    .dis {
+        text-align: center;
+        font-size: 17px;
+        margin: 0px;
+    }
+    .q {
+        font-size: 17px;
+    }
+}
+@media (max-width: 321px) {
+    @keyframes x {
+        0% {
+            right: 0px;
+            top: -2px;
+        }
+        100% {
+            right: 35px;
+            top: -2px;
+        }
+    }
+    .wel {
+        text-align: center;
+        font-size: 12px;
+        margin-top: 0px;
+        margin-bottom: 7px;
+    }
+    .dis {
+        text-align: center;
+        font-size: 15px;
+        margin: 0px;
+    }
+    .q {
+        font-size: 15px;
+    }
+}
